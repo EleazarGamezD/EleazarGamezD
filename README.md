@@ -4,6 +4,7 @@
 
   <a href="https://eleazargamez.dev"><img src="https://img.shields.io/badge/PORTFOLIO-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/eleazar-gamez"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://gitlab.com/EleazarGamezD"><img src="https://img.shields.io/badge/GITLAB-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" alt="GitLab" /></a>
   <a href="mailto:Eleazar.gamezd@gmail.com"><img src="https://img.shields.io/badge/EMAIL-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://x.com/Eleazar_Gamez"><img src="https://img.shields.io/badge/FOLLOW-111827?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 
